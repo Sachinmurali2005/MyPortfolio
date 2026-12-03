@@ -212,7 +212,7 @@ footer {
         height: 280px;
     }
     /* Modern Developer Portfolio Background */
-
+}
 body {
     background:
         linear-gradient(
@@ -276,4 +276,4 @@ body {
 .navbar ul li a:hover {
     text-shadow: 0 0 12px #38bdf8;
 }
-}
+
